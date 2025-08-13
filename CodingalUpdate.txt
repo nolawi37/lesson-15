@@ -1,0 +1,2 @@
+ i am overwriting the content
+ File in append mode ....Hi i am penguin i am 2 yr old
